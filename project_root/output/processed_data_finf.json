@@ -1,0 +1,16 @@
+[
+    {
+        "file_name": "english_test.txt_processed",
+        "file_path": "project_root/data/processed/english_test.txt_processed",
+        "file_size": 121,
+        "date_file_create": "2025-10-28",
+        "date_file_change": "2025-10-28"
+    },
+    {
+        "file_name": "russian_test.txt_processed",
+        "file_path": "project_root/data/processed/russian_test.txt_processed",
+        "file_size": 121,
+        "date_file_create": "2025-10-28",
+        "date_file_change": "2025-10-28"
+    }
+]

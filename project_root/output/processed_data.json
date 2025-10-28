@@ -1,0 +1,16 @@
+[
+    {
+        "filename": "english_test.txt_processed",
+        "origin_text": "Convert the text of the file4 Lowercase to Uppercase and vice versa\n",
+        "convert_text": "cONVERT THE TEXT OF THE FILE4 lOWERCASE TO uPPERCASE AND VICE VERSA\n",
+        "size_file": 69,
+        "date_last_change_file": "Tue Oct 28 22:01:39 2025"
+    },
+    {
+        "filename": "russian_test.txt_processed",
+        "origin_text": "текст файла4 Строчные Преобразовать в Верхний регистр и наоборот\n",
+        "convert_text": "ТЕКСТ ФАЙЛА4 сТРОЧНЫЕ пРЕОБРАЗОВАТЬ В вЕРХНИЙ РЕГИСТР И НАОБОРОТ\n",
+        "size_file": 121,
+        "date_last_change_file": "Tue Oct 28 22:01:39 2025"
+    }
+]
